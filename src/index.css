@@ -1,0 +1,1097 @@
+/* universal */
+.cursur{
+    cursor: pointer;
+}
+/* universal */
+
+/* home page */
+
+/* headtext srt */
+#option{
+    border: none;
+}
+
+/* headtext end */
+
+/* navbar style start */
+.mixtasFont{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.navbaricons{
+    cursor: pointer;
+}
+/* #stck{   
+    position: sticky;
+    top:0px;
+    z-index:1;
+    background-color: rgb(255, 253, 253);
+} */
+/* navbar style end */
+
+/* herosilde */
+.HeroContent{
+    position: absolute;
+    top:100px;
+    left:100px;
+}
+.heroOne{
+    background-image: url(./assets/images/HeroSilderImages/banner_01.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    height:500px;
+    width:100%;
+}
+.heroTwo{
+    background-image: url(./assets/images/HeroSilderImages/banner_02.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    height:500px;
+    width:100%;
+    
+}
+.heroThree{
+    background-image: url(./assets/images/HeroSilderImages/banner_03.jpg);
+    background-repeat: no-repeat;
+    background-position: top;
+    height:500px;
+    width:100%;
+}
+.preArrow>i{
+    position:absolute;
+    top:480px;
+    left:50px;
+    border: 1px  solid rgb(206, 202, 202);
+    border-radius: 100%;
+    color:rgb(253, 252, 252);
+    background-color:rgb(153, 151, 151);
+    padding:10px 15px;
+    z-index:1;
+}
+.preArrow>i:hover{
+    color: white;
+    background-color: black;
+}
+.nextArrow>i{
+    position:absolute;
+    top:480px;
+    right:50px;
+    border: 1px  solid rgb(206, 202, 202);
+    border-radius: 100%;
+    color:rgb(240, 239, 239);
+    background-color:rgb(95, 94, 94);
+    padding:10px 15px;
+    z-index:1;
+}
+.nextArrow>i:hover{
+    color: white;
+    background-color: black;
+}
+.navbarMenu{
+    display:flex;
+     gap:30px;
+     padding-top:15px;
+     align-items: center;
+}
+/* herosilde */
+/* icons */
+#iconOne{
+    position:absolute;
+    top:20px;
+    left:220px;
+    color:black;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    z-index:1;
+    visibility: hidden;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+
+}
+#newCard:hover #iconOne{
+visibility: visible;
+margin-top:10px;
+}
+#iconTwo{
+    position:absolute;
+    top:60px;
+    left:220px;
+    color:black;
+    z-index: 1;
+    visibility: hidden;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+}
+#newCard:hover #iconTwo{
+margin-top:10px;
+visibility: visible;
+}
+#iconThree{
+    position:absolute;
+    top:100px;
+    left:220px;
+    color:black;
+    z-index: 1;
+    visibility: hidden;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+}
+#newCard:hover #iconThree{
+margin-top:10px;
+visibility: visible;
+}
+
+
+/* icons */
+
+/* offer image */
+
+.offcls{
+    position:relative;
+    top:50px;
+    left:20px;
+}
+.img1{
+    background-image: url("./assets/images/OfferImages/Offer_image_01.jpg");
+    background-repeat: no-repeat;
+    height:300px;
+}
+.img2{
+    background-image: url("./assets/images/OfferImages/Offer_image_02.jpg");
+    height:300px;
+    background-repeat: no-repeat;
+}
+#img:hover{
+    transform: scale(1.1);
+    transition-duration: 1.1s;
+}
+.imageHover{
+    overflow: hidden;
+}
+/* offer image */
+
+/* logo srt */
+.logoPre{
+    position: absolute;
+    top:2250px;
+    left:110px;
+    color:rgb(17, 17, 17);
+    z-index: 1;
+}
+.logoNext{
+    position: absolute;
+    top:2250px;
+    left: 1220px;
+    z-index: 1;
+    color:rgb(8, 8, 8)
+}
+#logoslide>img{
+    height: 200px;
+    width: 200px;
+}
+
+/* logo srt */
+
+/* blog srt */
+.blogPre{
+    position: relative;
+    bottom:250px;
+    left:80px;
+    background-color: white;
+    color:black;
+    border-radius: 100%;
+    display: inline;
+    padding:12px;
+    z-index: 1;
+}
+.blogNext{
+    position: relative;
+    bottom:250px;
+    left:1190px;
+    background-color:white;
+    color:black;
+    border-radius: 100%;
+    display: inline;
+    padding:12px;
+    z-index: 1;
+}
+.blogNext:hover{
+    background-color:rgb(19, 18, 18);
+    color:rgb(236, 231, 231);
+}
+.blogPre:hover{
+    background-color:rgb(19, 18, 18);
+    color:rgb(236, 231, 231);
+}
+.blogImg:hover{
+    transform: scale(1.1);
+    transition-duration: 1.1s;
+    
+}
+.blogImgHover{
+    overflow: hidden;
+}
+
+/* blog srt */
+
+
+
+/* footerpage style start  */
+.footer{
+    background-color: black;
+}
+#icon>i{
+    border: 1px solid rgb(185, 185, 185);
+    border-radius: 100%;
+    padding:3px 7px 3px 7px;
+}
+#icon>i:hover{
+    background-color: white;
+    color: black;
+}
+
+#ptag>p:hover{
+    color: rgb(155, 155, 155);
+    cursor: pointer;
+}
+
+#mail{
+    text-decoration: none;
+    color: white;
+}
+
+/* footerpage style end */
+
+/* home page */
+
+/* contact */
+.contact{
+    font-size:60px;
+    font-weight:450;
+}
+#contactIcon{
+    font-size:30px;
+    border: 2px solid black;
+    background-color: black;
+    color:white;
+    border-radius: 100%;   
+    padding:20px 30px;
+    
+}
+#input{
+    border:1px solid rgb(224, 221, 221);
+    padding:10px;
+}
+#inputArea{
+    border:1px solid rgb(224, 221, 221);
+    height:200px;
+    padding:10px;
+
+}
+
+/* contact */
+
+/* about */
+.aboutDiv{
+    background-color: black;
+}
+.aboutFont{
+    margin:30px 0px;
+    padding:130px 30px;
+    text-align: center;
+    font-size: 65px;
+    font-weight: 400;
+}
+.aboutMainContent{
+    font-size: 60px;
+}
+.aboutContent{
+    font-size: 20px;
+}
+.aboutPre{
+    display:inline;
+    border:1px solid rgb(245, 242, 242);
+    border-radius: 100%;
+    padding:10px;
+    position: relative;
+    bottom:200px;
+    left:-20px;
+    z-index: 1;
+    background-color: white;
+    color:black;
+}
+.aboutNext{
+    display:inline;
+    border:1px solid rgb(245, 242, 242);
+    border-radius: 100%;
+    padding:10px;
+    position: relative;
+    bottom:205px;
+    left:1055px;
+    z-index: 1;
+    background-color: white;
+    color:black;
+
+}
+
+/* about */
+
+/* error page */
+
+.errorFont{
+font-size: 50px;
+letter-spacing: 15px;
+font-weight:400;
+}
+
+/* error page */
+/* shop */
+
+#iconShopOne{
+    position:absolute;
+    top:20px;
+    left:290px;
+    color:black;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    z-index:1;
+    visibility: hidden;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+
+}
+.ShopIcon:hover #iconShopOne{
+visibility: visible;
+margin-top:10px;
+}
+#iconShopTwo{
+    position:absolute;
+    top:80px;
+    left:290px;
+    color:black;
+    z-index: 1;
+    visibility: hidden;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+}
+.ShopIcon:hover #iconShopTwo{
+margin-top:10px;
+visibility: visible;
+}
+#iconShopThree{
+    position:absolute;
+    top:140px;
+    left:290px;
+    color:black;
+    z-index: 1;
+    visibility: hidden;
+    transition-property: visibility,margin-top;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    margin-top:15px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 100%;
+    padding:5px 10px;
+}
+.ShopIcon:hover #iconShopThree{
+margin-top:10px;
+visibility: visible;
+}
+/* product */
+
+#productId{
+    border:1px solid rgb(253, 252, 252);
+}
+/* product */
+
+/* media query */
+
+
+@media screen and (max-width:1440px) {
+
+    .head{
+        display:inline;
+    }
+
+    .menu{
+        display:none;
+    }
+
+    .navbarMenu{
+        display:flex;
+        gap:100px;
+        padding-top:15px;
+        align-items: center;
+    }
+
+    #iconOne{
+        left:210px;
+    }
+    #iconTwo{
+        left:210px;
+    }
+    #iconThree{
+        left:210px;
+    }
+    .logoPre{
+        position: absolute;
+        top:2230px;
+        left:60px;
+        color:rgb(7, 7, 7);
+        z-index: 1;
+    }
+    .logoNext{
+        position: absolute;
+        top:2230px;
+        left:1250px;
+        z-index: 1;
+        color:rgb(8, 8, 8);
+    }
+    #logoslide>img{
+        height: 200px;
+        width: 200px;
+        margin-left:0px;
+        margin-right: 5px;
+    }
+    #icon>i{
+    margin-left:10px;
+    cursor: pointer;
+    }
+    #ContactMap>iframe{
+         width:600px;
+         height:700px;
+    }
+     .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:1030px;
+    }
+    #aboutTeam1>img{
+        height:500px;
+        width:450px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:300px;
+        width:250px;
+    }
+    
+}
+@media screen and (max-width:1024px) {
+
+    .head{
+        display:inline;
+    }
+
+    .menu{
+        display:none;
+    }
+
+    .icons{
+        display:inline;
+    }
+
+    .menuOne{
+        display:inline;
+    }
+    .navbarMenu{
+        display:flex;
+        gap:20px;
+        padding-top:15px;
+        align-items: center;
+    }
+
+    #newCard{
+        margin:0px 5px;
+        
+    }
+    #iconOne{
+        left:163px;
+    }
+    #iconTwo{
+        left:163px;
+    }
+    #iconThree{
+        left:163px;
+    }
+    .logoPre{
+        position: absolute;
+        top:2160px;
+        left:10px;
+        color:rgb(17, 17, 17);
+        z-index: 1;
+    }
+    .logoNext{
+        position: absolute;
+        top:2160px;
+        left:970px;
+        z-index: 1;
+        color:rgb(8, 8, 8);
+    }
+    #logoslide>img{
+        height: 150px;
+        width: 150px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+   .blogPre{
+        bottom:250px;
+        left:10px;
+    }
+    .blogNext{
+        bottom:250px;
+        left:930px;
+    }
+    #icon>i{
+        margin-left:10px;
+        cursor: pointer;
+    }
+    .aboutFont{
+        margin:30px 0px;
+        padding:120px 50px;
+        text-align: center;
+        font-size: 65px;
+        font-weight: 400;
+    }
+
+    .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:876px;
+    }
+    #aboutTeam1>img{
+        height:500px;
+        width:450px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:300px;
+        width:250px;
+    }
+
+    #ContactMap>iframe{
+         width:450px;
+         height:700px;
+    }
+    
+}
+@media screen and (max-width:768px) {
+
+    .head{
+        display:none;
+    }
+
+    .menu{
+        display:inline;
+    }
+    
+    .menuOne{
+        display:none;
+    }
+
+    .icons{
+        display: none;
+    }
+
+    .menuContent{
+        display:flex; 
+        justify-content: space-between;
+        gap:260px;
+    }
+    .preArrow>i{
+        top:400px;
+    }
+    .nextArrow>i{
+        top:400px;
+    }
+
+    
+    #newCard{
+        margin:0px 10px;
+        
+    }
+    #iconOne{
+        left:250px;
+    }
+    #iconTwo{
+        left:250px;
+    }
+    #iconThree{
+        left:250px;
+    }
+
+    .logoPre{
+        position: absolute;
+        top:3585px;
+        left:10px;
+        color:rgb(17, 17, 17);
+        z-index: 1;
+    }
+    .logoNext{
+        position: absolute;
+        top:3585px;
+        left:724px;
+        z-index: 1;
+        color:rgb(8, 8, 8);
+    }
+    #logoslide>img{
+        height: 150px;
+        width: 150px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .blogPre{
+        bottom:250px;
+        left:10px;
+    }
+    .blogNext{
+        bottom:250px;
+        left:680px;
+    }
+    #icon>i{
+        margin-left:10px;
+        cursor: pointer;
+    }
+    .aboutFont{
+        margin:30px 0px;
+        padding:80px 10px;
+        text-align: center;
+        font-size: 65px;
+        font-weight: 400;
+    }
+
+    .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:638px;
+    }
+    #aboutTeam1>img{
+        height:500px;
+        width:680px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:300px;
+        width:170px;
+    }
+
+    #ContactMap>iframe{
+         width:700px;
+         height:500px;
+    }
+    #ShopNone{
+        display:none
+    }
+}
+
+@media screen and (max-width:425px) {
+
+    .head{
+        display:none;
+    }
+
+    .menu{
+        display:inline;
+    }
+
+    .menuOne{
+        display:none;
+    }
+
+    .menuContent{
+        display:flex; 
+        justify-content: space-between;
+        gap:130px;
+    }
+    
+    .HeroContent{
+        position: absolute;
+        top:100px;
+        left:50px;
+    }
+    .preArrow>i{
+        top:400px;
+    }
+    .nextArrow>i{
+        top:400px;
+    }
+    
+    #newCard{
+        margin:0px 30px;
+    }
+    #iconOne{
+        left:285px;
+    }
+    #iconTwo{
+        left:285px;
+    }
+    #iconThree{
+        left:285px;
+    }
+    .logoPre{
+        position: absolute;
+        top:5730px;
+        left:10px;
+        color:rgb(17, 17, 17);
+        z-index: 1;
+        }
+    .logoNext{
+        position: absolute;
+        top:5730px;
+        left:390px;
+        z-index: 1;
+        color:rgb(8, 8, 8)
+        }
+    #logoslide>img{
+        height: 100px;
+        width: 100px;
+        margin-left: 10px;
+        margin-right: 10px;
+        }
+    .blogPre{
+        bottom:250px;
+        left:20px;
+    }
+    .blogNext{
+        bottom:250px;
+        left:310px;
+    }
+    #icon>i{
+        margin-left:35px;
+        cursor: pointer;
+    }
+    .aboutFont{
+        margin:30px 0px;
+        padding:80px 0px;
+        text-align: center;
+        font-size: 25px;
+        font-weight: 400;
+    }
+
+    .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:343px;
+    }
+    #aboutTeam1>img{
+        height:400px;
+        width:390px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:250px;
+        width:200px;
+    }
+
+    #ContactMap>iframe{
+         width:400px;
+         height:400px;
+    }
+
+    #ShopNone{
+        display:none
+    }
+}
+@media screen and (max-width:375px) {
+
+    .head{
+        display:none;
+    }
+
+    .menu{
+        display:inline;
+    }
+
+    .menuOne{
+        display:none;
+    }
+
+    .menuContent{
+        display:flex; 
+        justify-content: space-between;
+        gap:120px;
+    }
+
+    .HeroContent{
+        position: absolute;
+        top:100px;
+        left:20px;
+    }
+    .preArrow>i{
+        top:400px;
+    }
+    .nextArrow>i{
+        top:400px;
+    }
+
+    
+    #newCard{
+        margin:0px 20px;
+    }
+    #iconOne{
+        left:260px;
+    }
+    #iconTwo{
+        left:260px;
+    }
+    #iconThree{
+        left:260px;
+    }
+
+    .logoPre{
+        position: absolute;
+        top:5480px;
+        left:10px;
+        color:rgb(17, 17, 17);
+        z-index: 1;
+        }
+    .logoNext{
+        position: absolute;
+        top:5480px;
+        left: 360px;
+        z-index: 1;
+        color:rgb(8, 8, 8)
+        }
+    #logoslide>img{
+        height: 100px;
+        width: 100px;
+        margin-left: 14px;
+        margin-right: 14px;
+        }
+
+    .blogPre{
+        bottom:250px;
+        left:20px;
+    }
+    .blogNext{
+        bottom:250px;
+        left:270px;
+    }
+    #icon>i{
+        margin-left: 25px;
+        cursor: pointer;
+    }
+    .aboutFont{
+        margin:30px 0px;
+        padding:35px 40px;
+        text-align: center;
+        font-size: 25px;
+        font-weight: 400;
+    }
+
+    .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:290px;
+    }
+    #aboutTeam1>img{
+        height:400px;
+        width:340px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:250px;
+        width:200px;
+    }
+
+    #ContactMap>iframe{
+         width:350px;
+         height:400px;
+    }
+
+    #ShopNone{
+        display:none
+    }
+
+}
+@media screen and (max-width:320px) {
+
+    .head{
+        display:none;
+    }
+
+    .menu{
+        display:inline;
+    }
+
+    .menuOne{
+        display:none;
+    }
+
+    .menuContent{
+        display:flex; 
+        justify-content: space-between;
+        gap:80px;
+    }
+
+    .HeroContent{
+        position: absolute;
+        top:100px;
+        left:20px;
+    }
+    .preArrow>i{
+        top:400px;
+    }
+    .nextArrow>i{
+        top:400px;
+    }
+    
+    #newCard{
+        margin:0px 10px;
+    }
+    #iconOne{
+        left:220px;
+    }
+    #iconTwo{
+        left:220px;
+    }
+    #iconThree{
+        left:220px;
+    }
+    .logoPre{
+        position: absolute;
+       top:5230px;
+        left:10px;
+        color:rgb(17, 17, 17);
+        z-index: 1;
+        }
+    .logoNext{
+        position: absolute;
+        top:5230px;
+        left: 270px;
+        z-index: 1;
+        color:rgb(8, 8, 8)
+        }
+    #logoslide>img{
+        height: 100px;
+        width: 100px;
+        margin-left: 10px;
+        }
+    .blogPre{
+        bottom:250px;
+        left:20px;
+    }
+    .blogNext{
+        bottom:250px;
+        left:220px;
+    }
+
+    #icon>i{
+        margin-left: 15px;
+        cursor: pointer;
+    }
+
+    .aboutFont{
+        margin:30px 0px;
+        padding:15px 20px;
+        text-align: center;
+        font-size: 25px;
+        font-weight: 400;
+    }
+
+    .aboutPre{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:-10px;
+    }
+    .aboutNext{
+        padding:8px;
+        position: relative;
+        bottom:160px;
+        left:235px;
+    }
+    #aboutTeam1>img{
+        height:400px;
+        width:290px;
+        margin:0px 8px;
+    }
+    #aboutTeam2>img{
+        height:250px;
+        width:300px;
+    }
+
+    #ContactMap>iframe{
+         width:300px;
+         height:400px;
+    }
+
+    #ShopNone{
+        display:none
+    }
+
+    #iconShopOne{
+        position:absolute;
+        top:20px;
+        left:240px;
+    }
+    #iconShopTwo{
+        position:absolute;
+        top:80px;
+        left:240px;
+    }
+
+    #iconShopThree{
+        position:absolute;
+        top:140px;
+        left:240px;
+    }
+}
+
+/* media query */
